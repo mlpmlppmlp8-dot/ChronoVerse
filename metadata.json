@@ -1,0 +1,6 @@
+{
+  "name": "历史大世界",
+  "description": "探索历史上的今天与五千年人类文明全景星图，支持时空穿越罗盘、东西方平行历史对照与史海试炼。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

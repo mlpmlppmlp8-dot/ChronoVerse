@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">历史大世界</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">今日史海</string>
+    <string name="nav_atlas">文明星图</string>
+    <string name="nav_parallel">时空对撞</string>
+    <string name="nav_trivia">史海试炼</string>
+
+    <!-- Today in History -->
+    <string name="today_subtitle">CHRONOATLAS · 历史上的今天</string>
+    <string name="today_pick_date">时空罗盘</string>
+    <string name="today_random_day">随机穿越</string>
+    <string name="today_jump_today">回到今天</string>
+    <string name="today_search_hint">搜索历史事件、人物或年份…</string>
+    <string name="today_cat_all">全部史料</string>
+    <string name="today_cat_events">重大事件</string>
+    <string name="today_cat_births">历史诞辰</string>
+    <string name="today_cat_deaths">伟人逝世</string>
+    <string name="today_cat_holidays">节庆纪念</string>
+    <string name="today_syncing">正在从维基百科史库同步最新史料…</string>
+    <string name="today_live_badge">维基百科实时史库</string>
+    <string name="today_curated_badge">馆藏精选史料</string>
+    <string name="today_empty_title">此筛选下暂无史料</string>
+    <string name="today_empty_desc">尝试切换分类、清空搜索词，或使用时空罗盘穿越到其他日期。</string>
+    <string name="today_retry">重新同步</string>
+    <string name="today_prev_day">前一天</string>
+    <string name="today_next_day">后一天</string>
+    <string name="today_time_dial_title">时空穿越罗盘</string>
+    <string name="today_time_dial_subtitle">拨动月份与日期，见证人类历史上任意一天的风云变幻</string>
+    <string name="today_confirm_travel">开启穿越</string>
+
+    <!-- Detail -->
+    <string name="detail_back">返回</string>
+    <string name="detail_share">分享史料</string>
+    <string name="detail_open_wiki">阅读完整百科</string>
+    <string name="detail_era_context">同时代世界坐标</string>
+    <string name="detail_historical_echo">历史回响</string>
+    <string name="detail_source_label">史料来源</string>
+
+    <!-- Civilization Atlas -->
+    <string name="atlas_title">人类文明星图</string>
+    <string name="atlas_subtitle">拖动时空滑块，俯瞰全球六大文明在同一瞬间的兴衰交响</string>
+    <string name="atlas_slice_label">当前时空切片</string>
+    <string name="atlas_epochs_title">人类六大史诗纪元</string>
+    <string name="atlas_epochs_subtitle">点击探索纪元核心发明、关键转折与代表文明</string>
+    <string name="atlas_milestones">纪元里程碑</string>
+    <string name="atlas_inventions">改变世界的发明</string>
+    <string name="atlas_figures">时代巨擘</string>
+
+    <!-- Parallel Realms -->
+    <string name="parallel_title">东西方平行时空</string>
+    <string name="parallel_subtitle">打破单一叙事，感受同一世纪里东方与世界的共振与碰撞</string>
+    <string name="parallel_east">东方脉络</string>
+    <string name="parallel_west">西方与世界</string>
+    <string name="parallel_collision">文明共振点</string>
+    <string name="parallel_butterfly_title">历史蝴蝶效应链</string>
+    <string name="parallel_butterfly_subtitle">一次偶然或抉择，如何像多米诺骨牌般改写人类命运</string>
+
+    <!-- Trivia -->
+    <string name="trivia_title">史海试炼场</string>
+    <string name="trivia_subtitle">检验你的历史时空坐标感，连胜冲击「大史官」称号</string>
+    <string name="trivia_mode_duel">谁更早？</string>
+    <string name="trivia_mode_year">年份盲盒</string>
+    <string name="trivia_streak">当前连胜</string>
+    <string name="trivia_best">本局最高</string>
+    <string name="trivia_score">试炼积分</string>
+    <string name="trivia_duel_prompt">以下两个历史大事件，哪一个发生得更早？</string>
+    <string name="trivia_year_prompt">根据线索拨动黄金时间轴，锁定事件发生的年份</string>
+    <string name="trivia_submit_guess">锁定年份</string>
+    <string name="trivia_next_round">下一题</string>
+    <string name="trivia_correct">洞察先机！回答正确</string>
+    <string name="trivia_wrong">时空错位！记住这一刻</string>
+
+    <!-- Theme & Accessibility -->
+    <string name="toggle_theme">切换昼夜馆藏主题</string>
+    <string name="cd_hero_art">历史大世界黄金星盘艺术插画</string>
+    <string name="cd_event_thumb">历史事件配图</string>
+</resources>
